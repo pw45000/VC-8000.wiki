@@ -26,7 +26,7 @@ Symbols: (I.e. labels and operands) are from 1 to 10 characters in length, the f
 
 ## Addresses:
 
-An address my be specified by a label.
+An address my be specified by a label. Labels should be at the beginning of their respective line, regardless of indentation due to how the data is parsed.
 
 ## Assembler Language Instructions:
 
